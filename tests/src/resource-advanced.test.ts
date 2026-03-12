@@ -1,7 +1,7 @@
 // External imports
-import { OpenApiSpec } from '@mcpify/core';
-import type { OpenApiSpecOptions } from '@mcpify/core';
-import { testApp } from '@mcpify/core/test';
+import { OpenApiSpec } from '@iflow-mcp/wycats-quick-mcp';
+import type { OpenApiSpecOptions } from '@iflow-mcp/wycats-quick-mcp';
+import { testApp } from '@iflow-mcp/wycats-quick-mcp/test';
 import { ResourceTemplate } from '@modelcontextprotocol/sdk/server/mcp.js';
 import type { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import type { ToolAnnotations } from '@modelcontextprotocol/sdk/types.js';

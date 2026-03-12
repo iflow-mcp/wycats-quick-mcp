@@ -202,6 +202,7 @@ const defaultDependencies: ParseSpecDependencies = {
 function createNormalizer(value: unknown): OASNormalize {
   const normalizer = new OASNormalize(value, {
     parser: { validate: { errors: { colorize: true } } },
+    enablePaths: true,
   });
 
   return normalizer;
